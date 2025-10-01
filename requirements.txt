@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pandas
+python-multipart
+pdfplumber
+openpyxl
+pydantic
+matplotlib
+streamlit
+requests
